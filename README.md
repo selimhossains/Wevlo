@@ -42,4 +42,4 @@ Wevlo is a native Kotlin + Jetpack Compose Android IDE and APK builder designed 
 
 ## Developer
 
-- **MD. Selim Hossain** — `selimhossainmd749@gmail.com` · [Telegram](https://t.me/selimhossains)
+- **MD. Selim Hossain** — `will be uploaded` · [Telegram](https://t.me/selimhossains)
