@@ -1,0 +1,6 @@
+{
+  "name": "Wevlo",
+  "description": "Build Android APKs and AABs from HTML/CSS/JS, websites, Kotlin, or Flutter projects right from your phone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
